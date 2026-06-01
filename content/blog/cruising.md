@@ -1,6 +1,7 @@
 ---
 title: What is Cruising?
 weight: 6
+description: A short explainer of cruising
 ---
 by Alexandra Miller, August 20, 2025.
 

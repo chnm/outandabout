@@ -2,6 +2,7 @@
 title: "The Power of Local Activism: A Short Essay on the History of the Alexandria Gay and Lesbian Community Association"
 author: Hannah LeComte
 weight: 4
+description: A history of the Alexandria Gay and Lesbian Community Association
 ---
 by Hannah Lecomte, August 20, 2025.
 

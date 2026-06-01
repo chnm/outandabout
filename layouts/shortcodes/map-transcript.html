@@ -1,0 +1,36 @@
+<div class="map-transcript-controls">
+  <button
+    id="transcript-toggle"
+    class="transcript-btn"
+    aria-expanded="false"
+    aria-controls="map-transcript"
+  >
+    Show map transcript
+  </button>
+</div>
+
+<section
+  id="map-transcript"
+  class="map-transcript"
+  aria-label="Map transcript"
+  hidden
+>
+  {{ .Inner | markdownify }}
+</section>
+
+<script>
+  (function () {
+    var btn = document.getElementById('transcript-toggle');
+    var panel = document.getElementById('map-transcript');
+    btn.addEventListener('click', function () {
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', String(!expanded));
+      btn.textContent = expanded ? 'Show map transcript' : 'Hide map transcript';
+      if (expanded) {
+        panel.setAttribute('hidden', '');
+      } else {
+        panel.removeAttribute('hidden');
+      }
+    });
+  })();
+</script>

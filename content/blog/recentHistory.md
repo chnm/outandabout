@@ -1,6 +1,7 @@
 ---
 title: Doing Recent History
 weight: 5
+description: A methodolgical essay about writing recent histories
 ---
 by Alexandra Miller, August 20, 2025.
 
@@ -17,7 +18,7 @@ Despite all these drawbacks, the study of the recent past also holds its own app
 
 Though for most of us, the recent past is not the period of our own study, it has been instructive to venture into the unique problems and opportunities which it offers. This project gave us a deeper appreciation for the archival collections that do exist, and for the power and pitfalls of oral history. 
 
-#### Notes
+### Notes
 [^1]: American Psychological Association, “1990s HIV/AIDS Timeline:
 HIV/AIDS Information for Youth,” 2017, https://www.apa.org/pi/aids/youth/nineties-timeline.
 

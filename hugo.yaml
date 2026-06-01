@@ -1,10 +1,10 @@
-baseURL: 'https://example.org/'
+baseURL: 'https://outandaboutnova.org/'
 languageCode: 'en-us'
 title: 'Out and About in Northern Virginia'
 
 params:
   tagline: "Exploring local queer history"
-  description: 'Description text for the project.'
+  description: "Explore the queer history of Northern Virginia's suburbs through oral history videos, scholarly essays, and interactive maps."
 
 markup:
   goldmark:
