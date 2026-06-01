@@ -1,6 +1,7 @@
 ---
 title: Introductory Essay
 weight: 1
+description: An overview of Virginian queer history.
 ---
 by Ashleigh Williams, September 7, 2025
 
@@ -14,7 +15,7 @@ Moreover, LGBTQ+ people could be found in many more places than simply cities. I
 
 Stories like these should be included in the history of Virginia, and thus more broadly, the history of the United States. This digital project comes at a time of deep-rooted political and social polarization in the United States. Though queer activists and community historians have continued to labor in the push for equal rights and social justice, LGBTQ+ rights have taken hits, particularly those protecting trans individuals. Our goal in presenting this history to the public is to accurately document *all* contributions to LGBTQ+ history. In doing so, the project hopes to build community in the Northern Virginia area and subverts recent attempts to erase queer history.               
 
-#### Notes
+### Notes
 [^1]: Lawrence R. Murphy, “Cleaning Up Newport: The U.S. Navy’s Prosecution of Homosexuals After World War I,” *Journal of American Culture* 7 (Fall, 1984), 57-64.
 
 [^2]: Tommy Dickinson, *Curing Queers’: Mental Nurses and Their Patients, 1935–74* (Manchester University Press, 2015).

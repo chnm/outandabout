@@ -1,11 +1,12 @@
+{{ define "title" }}{{ .Title }} | {{ .Site.Title }}{{ end }}
 {{ define "main" }}
-  <h1>{{ .Title }}</h1>
+  <h2>{{ .Title }}</h2>
   {{ .Content }}
   
   <ul>
     {{ range .Pages }}
     <li>
-      <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+      <a href="{{ .RelPermalink }}" aria-label="{{ .Title }} – {{ .Description }}">{{ .Title }} </a>
     </li>
     {{ end }}
   </ul>
